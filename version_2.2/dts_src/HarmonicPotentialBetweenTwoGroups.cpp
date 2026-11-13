@@ -124,6 +124,7 @@ double HarmonicPotentialBetweenTwoGroups::CalculateEnergyChange(vertex* p_vertex
         m_T_Group2COG = m_T_Group2COG + Dx*(1.0/m_G2Size);
     }
     else { // meaning the vertex move does not affect the distance between the two group
+    	m_DE = 0;
         return 0;
     }
     if(!DistanceCheck()){

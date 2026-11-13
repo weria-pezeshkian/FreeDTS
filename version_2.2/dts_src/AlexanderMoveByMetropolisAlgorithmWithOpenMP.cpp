@@ -543,6 +543,7 @@ std::vector<links*> AlexanderMoveByMetropolisAlgorithmWithOpenMP::GetEdgesWithIn
             temlinklist.insert(temlinklist.end(), ltem.begin(), ltem.end());
             if(v3->m_VertexType==1)
             temlinklist.push_back(v3->m_pPrecedingEdgeLink);
+                        temlinklist.push_back(p_edge);
         }
         if(v4->VertexOwnInclusion() || v4->GetNumberOfVF() != 0  )
         {
